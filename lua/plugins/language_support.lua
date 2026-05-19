@@ -32,23 +32,23 @@ return {
 				timeout_ms = 500,
 				lsp_format = "fallback",
 
-			}
+			},
 		},
 
 	},
 
 	--treesitter
 
-	{
-		"romus204/tree-sitter-manager.nvim",
-		dependencies = {}, -- tree-sitter CLI must be installed system-wide
-		config = function()
-			require("tree-sitter-manager").setup({
-				-- Default Options
-				ensure_installed = { "lua" }, -- list of parsers to install at the start of a neovim session
-			})
-		end,
-	},
+	-- {
+	-- 	"romus204/tree-sitter-manager.nvim",
+	-- 	dependencies = {}, -- tree-sitter CLI must be installed system-wide
+	-- 	config = function()
+	-- 		require("tree-sitter-manager").setup({
+	-- 			-- Default Options
+	-- 			ensure_installed = { "lua" }, -- list of parsers to install at the start of a neovim session
+	-- 		})
+	-- 	end,
+	-- },
 
 	-- language additions
 	--{
