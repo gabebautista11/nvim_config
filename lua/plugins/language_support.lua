@@ -46,20 +46,19 @@ return {
 			require("tree-sitter-manager").setup({
 				-- Default Options
 				ensure_installed = { "lua" }, -- list of parsers to install at the start of a neovim session
-				nohighlight = { "razor" },
 			})
-		end
+		end,
 	},
 
 	-- language additions
 	--{
 	--	"seblyng/roslyn.nvim",
-		-----@module 'roslyn.config'
+	-----@module 'roslyn.config'
 	--	---@type RoslynNvimConfig
---		opts = {
-			-- your configuration comes here; leave empty for default settings
---			filewatching = "off",
---		},
+	--		opts = {
+	-- your configuration comes here; leave empty for default settings
+	--			filewatching = "off",
+	--		},
 	--}
 
 
