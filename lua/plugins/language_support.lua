@@ -51,15 +51,14 @@ return {
 	-- },
 
 	-- language additions
-	--{
-	--	"seblyng/roslyn.nvim",
-	-----@module 'roslyn.config'
-	--	---@type RoslynNvimConfig
-	--		opts = {
-	-- your configuration comes here; leave empty for default settings
-	--			filewatching = "off",
-	--		},
-	--}
+	-- {
+	-- 	"seblyng/roslyn.nvim",
+	-- ---@module 'roslyn.config'
+	-- 	---@type RoslynNvimConfig
+	-- 		opts = {
+	-- 			filewatching = "off",
+	-- 		},
+	-- }
 
 
 }
