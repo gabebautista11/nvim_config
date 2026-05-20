@@ -6,6 +6,7 @@ return {
 			-- optional: provides snippets for the snippet source
 			"rafamadriz/friendly-snippets",
 		},
+		event = "InsertEnter",
 		version = "1.*",
 		build = function()
 			-- build the fuzzy matcher, wait up to 60 seconds

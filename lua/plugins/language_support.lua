@@ -23,11 +23,13 @@ return {
 			"neovim/nvim-lspconfig",
 
 		},
+		event = "BufReadPre",
 	},
 
 	--Formatting Mangement
 	{
 		'stevearc/conform.nvim',
+		event = "BufReadPre",
 		opts = {
 			format_on_save = {
 				timeout_ms = 500,
