@@ -27,21 +27,24 @@ return {
 
 	},
 	{
-		'stevearc/oil.nvim',
-		---@module 'oil'
-		---@type oil.SetupOpts
-		opts = {},
-		-- Optional dependencies
-		dependencies = { { "nvim-mini/mini.icons", opts = {} } },
-		-- dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
-		-- Lazy loading is not recommended because it is very tricky to make it work correctly in all situations.
-		lazy = false,
+		"nvim-tree/nvim-tree.lua",
+		dependencies = {
+			"nvim-tree/nvim-web-devicons",
+		},
+		init = function()
+			vim.g.loaded_netrw = 1
+			vim.g.loaded_netrwPlugin = 1
+			vim.opt.termguicolors = true
+		end,
+		config = function()
+			require("nvim-tree").setup()
+		end,
 	},
+
 	{
 		'leo-alvarenga/homecoming.nvim',
 		branch = 'nightly', -- Optional: specify the nightly branch if you want to use the latest features
 		dependencies = {
-			"stevearc/oil.nvim",
 
 		},
 		opts = {
@@ -54,7 +57,7 @@ return {
 						{
 							label = "Explore",
 							action = function()
-								require("oil").open()
+								require("nvim-tree.api").tree.open()
 							end,
 						},
 						{
@@ -84,7 +87,9 @@ return {
 						{
 							label = "Neovim Configuration",
 							action = function()
-								require("oil").open(vim.fn.stdpath("config"))
+								require("nvim-tree.api").tree.toggle({
+									path = vim.fn.stdpath("config"),
+								})
 							end,
 						},
 					}
