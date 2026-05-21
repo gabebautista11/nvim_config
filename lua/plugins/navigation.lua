@@ -41,6 +41,13 @@ return {
 		config = function()
 			require("nvim-tree").setup()
 		end,
+
+		keys = {
+			{
+				"<leader>e", "<cmd>NvimTreeFocus<cr>", desc = "Focus File Tree"
+			},
+
+		},
 	},
 
 	{

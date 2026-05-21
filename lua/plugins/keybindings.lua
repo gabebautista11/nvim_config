@@ -45,6 +45,8 @@ return {
 					miniclue.gen_clues.registers(),
 					miniclue.gen_clues.windows(),
 					miniclue.gen_clues.z(),
+
+					{ mode = "n", keys = "<Leader>t", desc = "Telescope" },
 				},
 				window = {
 					delay = 0,
