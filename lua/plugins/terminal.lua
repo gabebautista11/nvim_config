@@ -13,7 +13,7 @@ return {
 			},
 
 			on_open = function(term)
-				vim.keymap.set("t", "<Esc>", function()
+				vim.keymap.set("t", "<C-t>", function()
 						term:close()
 					end,
 					{ buffer = term.bufnr, noremap = true, silent = true })
