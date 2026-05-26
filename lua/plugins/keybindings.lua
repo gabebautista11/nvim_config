@@ -46,9 +46,10 @@ return {
 					miniclue.gen_clues.windows(),
 					miniclue.gen_clues.z(),
 
-					{ mode = "n", keys = "<Leader>t", desc = "Telescope" },
-					{ mode = "n", keys = "<leader>b", desc = "Buffer" },
-					{ mode = "n", keys = "<leader>l", desc = "LSP" }
+					{ mode = "n", keys = "<Leader>t",  desc = "Telescope" },
+					{ mode = "n", keys = "<leader>b",  desc = "Buffer" },
+					{ mode = "n", keys = "<leader>l",  desc = "LSP" },
+					{ mode = "n", keys = "<leader>lg", desc = "LSP Goto" }
 				},
 				window = {
 					delay = 0,

@@ -44,13 +44,13 @@ return {
 						"<leader>la", vim.lsp.buf.code_action, desc = "Code Action",
 					},
 					{
-						"<leader>ld", vim.lsp.buf.defenition, desc = "Goto Defenition",
+						"<leader>lgd", vim.lsp.buf.defenition, desc = "Goto Defenition",
 					},
 					{
-						"<leader>lr", vim.lsp.buf.references, desc = "Goto Reference",
+						"<leader>lgr", vim.lsp.buf.references, desc = "Goto Reference",
 					},
 					{
-						"<leader>lk", vim.lsp.buf.hover, desc = "Hover Docs",
+						"<leader>ld", vim.lsp.buf.hover, desc = "Hover Docs",
 					}
 				},
 			},
