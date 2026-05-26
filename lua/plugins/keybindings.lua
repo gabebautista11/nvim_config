@@ -47,7 +47,8 @@ return {
 					miniclue.gen_clues.z(),
 
 					{ mode = "n", keys = "<Leader>t", desc = "Telescope" },
-					{ mode = "n", keys = "<leader>b", desc = "Buffer" }
+					{ mode = "n", keys = "<leader>b", desc = "Buffer" },
+					{ mode = "n", keys = "<leader>l", desc = "LSP" }
 				},
 				window = {
 					delay = 0,

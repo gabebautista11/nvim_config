@@ -35,6 +35,17 @@ return {
 						filetypes = { "html", "razor" },
 
 					})
+
+					vim.api.nvim_create_autocmd("LspAttach", {
+						callback = function(event)
+							local map = vim.keymap.set
+
+							map("n", "<leader>lr", vim.lsp.buf.rename, {
+								buffer = event.buf,
+								desc = "Rename Symbol",
+							})
+						end,
+					})
 				end,
 			},
 
@@ -78,6 +89,7 @@ return {
 	-- 			filewatching = "off",
 	-- 		},
 	-- }
+	--
 
 
 }
