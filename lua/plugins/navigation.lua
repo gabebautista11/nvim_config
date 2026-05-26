@@ -39,7 +39,11 @@ return {
 			vim.opt.termguicolors = true
 		end,
 		config = function()
-			require("nvim-tree").setup()
+			require("nvim-tree").setup({
+				view = {
+					width = {},
+				}
+			})
 		end,
 
 		keys = {

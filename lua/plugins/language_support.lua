@@ -20,7 +20,23 @@ return {
 				}
 			},
 
-			"neovim/nvim-lspconfig",
+			{
+				"neovim/nvim-lspconfig",
+				config = function()
+					vim.lsp.config("csharp_ls", {
+						init_options = {
+							['csharp.razorSupport'] = true,
+						},
+
+						filetypes = { "cs", "razor" },
+					})
+
+					vim.lsp.config("html", {
+						filetypes = { "html", "razor" },
+
+					})
+				end,
+			},
 
 		},
 		event = "BufReadPre",
