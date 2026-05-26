@@ -35,18 +35,24 @@ return {
 						filetypes = { "html", "razor" },
 
 					})
-
-					vim.api.nvim_create_autocmd("LspAttach", {
-						callback = function(event)
-							local map = vim.keymap.set
-
-							map("n", "<leader>lr", vim.lsp.buf.rename, {
-								buffer = event.buf,
-								desc = "Rename Symbol",
-							})
-						end,
-					})
 				end,
+				keys = {
+					{
+						"<leader>lr", vim.lsp.buf.rename, desc = "Rename Symbol",
+					},
+					{
+						"<leader>la", vim.lsp.buf.code_action, desc = "Code Action",
+					},
+					{
+						"<leader>ld", vim.lsp.buf.defenition, desc = "Goto Defenition",
+					},
+					{
+						"<leader>lr", vim.lsp.buf.references, desc = "Goto Reference",
+					},
+					{
+						"<leader>lk", vim.lsp.buf.hover, desc = "Hover Docs",
+					}
+				},
 			},
 
 		},
